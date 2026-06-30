@@ -1,0 +1,26 @@
+@baseUrl = http://localhost:3000
+@authToken = <your-token>
+
+### Get all orders
+GET {{baseUrl}}/orders
+
+### Get order by id
+GET {{baseUrl}}/orders/<order-id>
+
+### Create order (Protected)
+POST {{baseUrl}}/orders
+Content-Type: application/json
+Authorization: Bearer {{authToken}}
+
+{"product": "Gaming Mouse 3", "quantity": 2, "price": 4000}
+
+### Update order (Protected)
+PATCH {{baseUrl}}/orders/<order-id>
+Content-Type: application/json
+Authorization: Bearer {{authToken}}
+
+{"product": "Gaming Mouse UPDATED", "quantity": 1, "price": 400}
+
+### Delete order (Protected)
+DELETE {{baseUrl}}/orders/<order-id>
+Authorization: Bearer {{authToken}}

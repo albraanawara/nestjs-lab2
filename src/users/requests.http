@@ -1,0 +1,13 @@
+@baseUrl = http://localhost:3000
+
+### User signup (creates a user via auth)
+POST {{baseUrl}}/auth/signup
+Content-Type: application/json
+
+{"email": "alice@example.com", "password": "secret123", "name": "Alice"}
+
+### User login (returns JWT token)
+POST {{baseUrl}}/auth/login
+Content-Type: application/json
+
+{"email": "alice@example.com", "password": "secret123"}
